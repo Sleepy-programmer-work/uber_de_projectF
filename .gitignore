@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+src/.venv/
+
+# Environment variables and secrets
+.env
+src/.env
+
+# Documentation and reports
+src/architecture.md
+src/test_report.md
+src/update.md
+documentation.md
+read.md
